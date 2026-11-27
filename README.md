@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Akash 👋
 
-<!--
-**AKASH12221/AKASH12221** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year **B.Tech CSE (AI & ML)** student at Malla Reddy Engineering College (MRDU), Hyderabad — and the **Founder & Developer of [PlayXcrew](https://playxcrew.com)**, a live esports tournament platform.
 
-Here are some ideas to get you started:
+## 🚀 What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[PlayXcrew](https://playxcrew.com)** — a live platform where players discover esports tournaments, form squads, book slots and play. It runs in production with real users:
+
+- Player accounts and squad management
+- Tournament listings and slot booking
+- UPI-based payments
+- Membership passes for regular players
+
+**[Dip N Dessert](https://dipndessert.in)** — a live business website I built for a dessert outlet in Hyderabad, with online ordering, website-exclusive offers, and menu & store details.
+
+👉 Try it live: **https://playxcrew.com**
+
+## 🛠️ Tech I work with
+
+- **Frontend:** HTML · CSS · JavaScript
+- **Backend:** Node.js · Express (basics) · SQLite
+- **Languages:** JavaScript · Python
+- **Tools & platforms:** Git · GitHub · Vercel · AWS EC2
+
+## 📚 Currently learning
+
+- Building stronger full-stack JavaScript (deeper Node.js / Express)
+- Writing cleaner, more responsive CSS layouts
+- Python for scripting and small tools
+
+## 🎯 What I'm looking for
+
+**Web development internships** — remote preferred, also open to opportunities in Hyderabad / Telangana. I bring a live, production product (not just tutorial projects) and I'm available to start immediately.
+
+## 📫 Reach me
+
+- Email: **akashaitipamula@gmail.com**
+- My product: **https://playxcrew.com**
+
+Thanks for stopping by!
