@@ -1,17 +1,17 @@
 # Hi, I'm Akash 👋
 
-I'm a final-year **B.Tech CSE (AI & ML)** student at Malla Reddy Engineering College (MRDU), Hyderabad — and the **Founder & Developer of [PlayXcrew](https://playxcrew.com)**, a live esports tournament platform.
+I'm a final-year **B.Tech CSE (AI & ML)** student at Malla Reddy Engineering College (MRDU), Hyderabad, and the **Founder & Developer of [PlayXcrew](https://playxcrew.com)**, a live esports tournament platform.
 
 ## 🚀 What I'm building
 
-**[PlayXcrew](https://playxcrew.com)** — a live platform where players discover esports tournaments, form squads, book slots and play. It runs in production with real users:
+**[PlayXcrew](https://playxcrew.com)**: a live platform where players discover esports tournaments, form squads, book slots and play. It runs in production with real users:
 
 - Player accounts and squad management
 - Tournament listings and slot booking
 - UPI-based payments
 - Membership passes for regular players
 
-**[Dip N Dessert](https://dipndessert.in)** — a live business website I built for a dessert outlet in Hyderabad, with online ordering, website-exclusive offers, and menu & store details.
+**[Dip N Dessert](https://dipndessert.in)**: a live business website I built for a dessert outlet in Hyderabad, with online ordering, website-exclusive offers, and menu & store details.
 
 👉 Try it live: **https://playxcrew.com**
 
