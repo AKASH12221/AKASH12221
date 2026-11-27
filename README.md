@@ -28,10 +28,6 @@ I'm a final-year **B.Tech CSE (AI & ML)** student at Malla Reddy Engineering Col
 - Writing cleaner, more responsive CSS layouts
 - Python for scripting and small tools
 
-## 🎯 What I'm looking for
-
-**Web development internships** — remote preferred, also open to opportunities in Hyderabad / Telangana. I bring a live, production product (not just tutorial projects) and I'm available to start immediately.
-
 ## 📫 Reach me
 
 - Email: **akashaitipamula@gmail.com**
